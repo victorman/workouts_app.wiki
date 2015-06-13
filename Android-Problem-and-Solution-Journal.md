@@ -3,13 +3,13 @@ Since this is really my first android app I will run into a lot of problems. Thi
 ####  Binary XML file line #1: Error inflating class fragment
 This error would occur on start up.
 
-activity_welcome.xml
+_activity_welcome.xml_  
 `<fragment xmlns:android="http://schemas.android.com/apk/res/android"`
     `xmlns:tools="http://schemas.android.com/tools"`
     `android:layout_width="match_parent" android:layout_height="match_parent"`
     `android:id="@+id/fragment_workout_list"/>`
 
-WelcomeActivity.java
+_WelcomeActivity.java_  
 `@Override`
 `protected void onCreate(Bundle savedInstanceState) {`
 `...`
