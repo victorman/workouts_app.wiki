@@ -19,9 +19,9 @@ _WelcomeActivity.java_
 `}`  
 
 **Solution:**  
-The solution was to add the following lines to activity_welcome.xml
-`android:name="se.frand.app.workout.WorkoutListFragment"`
-`tools:context="se.frand.app.workout.WorkoutListFragment"`
-`tools:layout="@android:layout/list_content"`
+The solution was to add the following lines to activity_welcome.xml  
+`android:name="se.frand.app.workout.WorkoutListFragment"`  
+`tools:context="se.frand.app.workout.WorkoutListFragment"`  
+`tools:layout="@android:layout/list_content"`  
 
 Actually the reasoning isn't exactly clear to me. I guess making a WorkoutListFragment object in WelcomeActivity is not enough to let the activity know which class to run when running the fragment.
