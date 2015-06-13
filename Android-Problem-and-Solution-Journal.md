@@ -38,9 +38,9 @@ _activity_welcome.xml_
     `tools:layout="@android:layout/list_content"`  
     `android:id="@+id/fragment_workout_list"/>`  
 
-This is the layout after the solution of the previous problem. Obviously it expects to show a workout list fragment.
+This is the layout after the solution of the previous problem. Obviously it expects to show a `WorkoutListFragment`.
 
-Then I began to think. With my large screen layout, I plan on interchanging `WorkoutPlanViewFragment` and `WorkoutPlanEditFormat`. Indeed I could use one Fragment and change the List Item's layout but I thought I'd simplify the problem. I think it still can be simpler, but I still have a problem.
+Then I began to think. With my large screen layout, I plan on interchanging `WorkoutPlanViewFragment` and `WorkoutPlanEditFragment`. Indeed I could use one Fragment and change the List Item's layout but I thought I'd simplify the problem. I think it still can be simpler, but I still have a problem.
 
 **Solution:**  
 So I ended up replacing fragment with relativeLayout and omitting the very part that solved the last problem. Here's the new `welcome_activity.xml`. Notice I renamed it to differentiate it from the fragment layout file `fragment_workout_list.xml`.
