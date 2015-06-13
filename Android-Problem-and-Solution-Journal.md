@@ -6,16 +6,16 @@ This error would occur on start up.
 
 _activity_welcome.xml_  
 `<fragment xmlns:android="http://schemas.android.com/apk/res/android"`  
-    `xmlns:tools="http://schemas.android.com/tools"`  
-    `android:layout_width="match_parent" android:layout_height="match_parent"`  
-    `android:id="@+id/fragment_workout_list"/>`  
+`    xmlns:tools="http://schemas.android.com/tools"`  
+`    android:layout_width="match_parent" android:layout_height="match_parent"`  
+`    android:id="@+id/fragment_workout_list"/>`  
 
 _WelcomeActivity.java_  
 `@Override`  
 `protected void onCreate(Bundle savedInstanceState) {`  
-`...`  
-`WorkoutListFragment listFragment = ((WorkoutListFragment) getSupportFragmentManager()`  
-            `.findFragmentById(R.id.fragment_workout_list));`  
+`    ...`  
+`    WorkoutListFragment listFragment = ((WorkoutListFragment) getSupportFragmentManager()`  
+`        .findFragmentById(R.id.fragment_workout_list));`  
 `}`  
 
 **Solution:**  
