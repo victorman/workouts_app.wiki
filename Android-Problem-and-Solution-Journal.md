@@ -1,7 +1,8 @@
 Since this is really my first android app I will run into a lot of problems. This is a page to have a record of those obstacles.
 
 ####  Binary XML file line #1: Error inflating class fragment
-This error would occur on start up.
+This error would occur on start up.  
+> java.lang.RuntimeException: Unable to start activity ComponentInfo{se.frand.app.workout/se.frand.app.workout.WelcomeActivity}: android.view.InflateException: Binary XML file line #1: Error inflating class fragment
 
 _activity_welcome.xml_  
 `<fragment xmlns:android="http://schemas.android.com/apk/res/android"`  
