@@ -4,18 +4,18 @@ Since this is really my first android app I will run into a lot of problems. Thi
 This error would occur on start up.
 
 _activity_welcome.xml_  
-`<fragment xmlns:android="http://schemas.android.com/apk/res/android"`
-    `xmlns:tools="http://schemas.android.com/tools"`
-    `android:layout_width="match_parent" android:layout_height="match_parent"`
-    `android:id="@+id/fragment_workout_list"/>`
+`<fragment xmlns:android="http://schemas.android.com/apk/res/android"`  
+    `xmlns:tools="http://schemas.android.com/tools"`  
+    `android:layout_width="match_parent" android:layout_height="match_parent"`  
+    `android:id="@+id/fragment_workout_list"/>`  
 
 _WelcomeActivity.java_  
-`@Override`
-`protected void onCreate(Bundle savedInstanceState) {`
-`...`
-`WorkoutListFragment listFragment = ((WorkoutListFragment) getSupportFragmentManager()`
-            `.findFragmentById(R.id.fragment_workout_list));`
-`}`
+`@Override`  
+`protected void onCreate(Bundle savedInstanceState) {`  
+`...`  
+`WorkoutListFragment listFragment = ((WorkoutListFragment) getSupportFragmentManager()`  
+            `.findFragmentById(R.id.fragment_workout_list));`  
+`}`  
 
 **Solution:**  
 The solution was to add the following lines to activity_welcome.xml
