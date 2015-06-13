@@ -17,7 +17,7 @@ WelcomeActivity.java
             `.findFragmentById(R.id.fragment_workout_list));`
 `}`
 
-*Solution:
+**Solution:**  
 The solution was to add the following lines to activity_welcome.xml
 `android:name="se.frand.app.workout.WorkoutListFragment"`
 `tools:context="se.frand.app.workout.WorkoutListFragment"`
